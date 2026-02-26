@@ -1,0 +1,54 @@
+
+============================================
+       LINUX LOG FILE ANALYZER REPORT
+============================================
+  File Analyzed : access.log
+  Generated On  : Wed Feb 25 20:56:09 EST 2026
+  Total Entries : 1000
+============================================
+
+>> TOP 5 IP ADDRESSES (Most Requests)
+
+   119   requests  →  45.33.32.156
+   110   requests  →  66.249.66.1
+   107   requests  →  172.16.0.10
+   104   requests  →  185.220.101.5
+   101   requests  →  8.8.8.8
+
+============================================
+>> TOP 5 MOST VISITED PAGES
+
+   111   visits  →  /contact
+   109   visits  →  /login
+   106   visits  →  /about
+   103   visits  →  /services
+   98    visits  →  /pricing
+
+============================================
+>> HTTP STATUS CODE BREAKDOWN
+
+   200    [OK]  →  609
+   404    [Not Found]  →  202
+   301    [Redirect]  →  104
+   500    [Server Error]  →  85
+
+============================================
+>> ERROR SUMMARY
+
+   Total Requests  : 1000
+   Successful (200): 609
+   404 Errors      : 202
+   500 Errors      : 85
+   Error Rate      : 28.70%
+
+============================================
+>> PEAK TRAFFIC HOUR
+
+   Hour 20:00  →  52 requests
+   Hour 3:00  →  50 requests
+   Hour 0:00  →  49 requests
+
+============================================
+  Report saved to: report_20260225_205609.txt
+============================================
+
